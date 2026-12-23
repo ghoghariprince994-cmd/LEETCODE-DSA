@@ -24,8 +24,7 @@ public:
         if(sum==t && root->left==NULL &&  root->right==NULL)
           { 
             res.push_back(p);
-           p.clear();
-           sum=sum-root->val;
+         
            return;
            }
         
